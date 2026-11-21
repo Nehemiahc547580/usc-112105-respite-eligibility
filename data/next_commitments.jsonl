@@ -1,0 +1,3 @@
+{"commitment":"c1","carer":"fall-east-01","beneficiary":"recipient-fall-east-01","slot":"e-weekday","start":540,"stop":650,"state":"signed"}
+{"commitment":"c2","carer":"fall-west-01","beneficiary":"recipient-fall-west-01","slot":"w-weekday","start":560,"stop":650,"state":"signed"}
+{"commitment":"c3","carer":"fall-west-01","beneficiary":"recipient-fall-west-01","slot":"w-weekday","start":690,"stop":750,"state":"signed"}

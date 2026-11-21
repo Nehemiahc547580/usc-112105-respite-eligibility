@@ -1,0 +1,92 @@
+{
+  "applications": [
+    "application",
+    "district",
+    "season",
+    "beneficiary",
+    "carer",
+    "applied_on",
+    "locked_score",
+    "availability"
+  ],
+  "decisions": [
+    "decision",
+    "application",
+    "offered",
+    "basis",
+    "made_on"
+  ],
+  "score_reviews": [
+    "review",
+    "application",
+    "score",
+    "effective"
+  ],
+  "care_intervals": [
+    "duty",
+    "carer",
+    "beneficiary",
+    "week",
+    "start_min",
+    "stop_min"
+  ],
+  "visits": [
+    "visit",
+    "application",
+    "week",
+    "state",
+    "start_min",
+    "stop_min",
+    "replaces"
+  ],
+  "interviews": [
+    "interview",
+    "application",
+    "carer",
+    "state",
+    "other_rest_minutes",
+    "due_on"
+  ],
+  "cutoffs": [
+    "scope",
+    "season",
+    "district",
+    "original",
+    "lower",
+    "upper",
+    "min_side_size"
+  ],
+  "other_changes": [
+    "change",
+    "season",
+    "district",
+    "from_score",
+    "policy"
+  ],
+  "capacity": [
+    "slot",
+    "district",
+    "time_kind",
+    "total",
+    "already_promised"
+  ],
+  "next_duties": [
+    "request",
+    "carer",
+    "beneficiary",
+    "district",
+    "time_kind",
+    "start",
+    "stop",
+    "desired_minutes"
+  ],
+  "next_commitments": [
+    "commitment",
+    "carer",
+    "beneficiary",
+    "slot",
+    "start",
+    "stop",
+    "state"
+  ]
+}

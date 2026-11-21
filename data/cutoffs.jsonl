@@ -1,0 +1,4 @@
+{"scope":"spring-east","season":"spring","district":"east","original":42,"lower":40,"upper":44,"min_side_size":12}
+{"scope":"spring-west","season":"spring","district":"west","original":47,"lower":45,"upper":49,"min_side_size":12}
+{"scope":"fall-east","season":"fall","district":"east","original":43,"lower":41,"upper":45,"min_side_size":12}
+{"scope":"fall-west","season":"fall","district":"west","original":48,"lower":46,"upper":50,"min_side_size":12}

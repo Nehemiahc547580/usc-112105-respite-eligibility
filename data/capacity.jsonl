@@ -1,0 +1,4 @@
+{"slot":"e-weekday","district":"east","time_kind":"weekday","total":24,"already_promised":9}
+{"slot":"e-weekend","district":"east","time_kind":"weekend","total":8,"already_promised":7}
+{"slot":"w-weekday","district":"west","time_kind":"weekday","total":13,"already_promised":4}
+{"slot":"w-weekend","district":"west","time_kind":"weekend","total":5,"already_promised":5}
