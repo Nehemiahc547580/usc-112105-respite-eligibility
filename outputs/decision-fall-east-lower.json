@@ -1,0 +1,287 @@
+{
+  "decision": {
+    "scope": "fall-east",
+    "policy": "lower",
+    "threshold": 41,
+    "decided_on": "2026-11-22",
+    "data_version": "5a0594ced2581137"
+  },
+  "evidence_usable": true,
+  "evidence_note": "受影响分数段 [41, 42] 在可估计范围 [39, 47] 内",
+  "realizable_slots": [
+    {
+      "carer": "fall-east-12",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105
+    },
+    {
+      "carer": "fall-east-12",
+      "slot": "e-weekend",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-38",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-50",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-23",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105
+    },
+    {
+      "carer": "fall-east-35",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105
+    },
+    {
+      "carer": "fall-east-08",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-47",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105
+    },
+    {
+      "carer": "fall-east-20",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-32",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-45",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120
+    },
+    {
+      "carer": "fall-east-05",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105
+    },
+    {
+      "carer": "fall-east-17",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105
+    }
+  ],
+  "unfilled": [
+    {
+      "carer": "fall-east-51",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105,
+      "beneficiaries": [
+        "recipient-fall-east-51"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-24",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120,
+      "beneficiaries": [
+        "recipient-fall-east-24"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-36",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120,
+      "beneficiaries": [
+        "recipient-fall-east-36"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-09",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105,
+      "beneficiaries": [
+        "recipient-fall-east-09"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-48",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120,
+      "beneficiaries": [
+        "recipient-fall-east-48"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-21",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105,
+      "beneficiaries": [
+        "recipient-fall-east-21"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-34",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105,
+      "beneficiaries": [
+        "recipient-fall-east-33"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-06",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120,
+      "beneficiaries": [
+        "recipient-fall-east-06"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-45",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 555,
+      "stop": 660,
+      "minutes": 105,
+      "beneficiaries": [
+        "recipient-fall-east-45"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-18",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120,
+      "beneficiaries": [
+        "recipient-fall-east-18"
+      ],
+      "reason": "容量不足"
+    },
+    {
+      "carer": "fall-east-30",
+      "district": "east",
+      "time_kind": "weekend",
+      "start": 540,
+      "stop": 660,
+      "minutes": 120,
+      "beneficiaries": [
+        "recipient-fall-east-30"
+      ],
+      "reason": "容量不足"
+    }
+  ],
+  "continue_verification": [
+    "fall-east-17"
+  ],
+  "locked_commitments": [
+    {
+      "commitment": "c1",
+      "carer": "fall-east-01",
+      "beneficiary": "recipient-fall-east-01",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 650,
+      "matches_duty": false
+    },
+    {
+      "commitment": "c2",
+      "carer": "fall-west-01",
+      "beneficiary": "recipient-fall-west-01",
+      "slot": "w-weekday",
+      "time_kind": "weekday",
+      "start": 560,
+      "stop": 650,
+      "matches_duty": true
+    },
+    {
+      "commitment": "c3",
+      "carer": "fall-west-01",
+      "beneficiary": "recipient-fall-west-01",
+      "slot": "w-weekday",
+      "time_kind": "weekday",
+      "start": 690,
+      "stop": 750,
+      "matches_duty": false
+    }
+  ],
+  "note": "留待下一季复盘时核对当初的判断；签收承诺未参与再分配。"
+}

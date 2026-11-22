@@ -1,0 +1,2357 @@
+{
+  "data_version": "5a0594ced2581137",
+  "scopes": [
+    {
+      "scope": "spring-east",
+      "season": "spring",
+      "district": "east",
+      "cutoff": 42,
+      "candidates": {
+        "lower": 40,
+        "upper": 44
+      },
+      "min_side_size": 12,
+      "n_carers": 47,
+      "bandwidth": 4,
+      "first_stage": {
+        "tau": 0.9415204678362552,
+        "se": 0.11881245105514712,
+        "ci_low": 0.7086523428532389,
+        "ci_high": 1.1743885928192714,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "reduced_form": {
+        "tau": 144.98556210720415,
+        "se": 31.974867226338453,
+        "ci_low": 82.31597393313064,
+        "ci_high": 207.65515028127766,
+        "n_left": 14,
+        "n_right": 18
+      },
+      "service_form": {
+        "tau": 152.28070175438575,
+        "se": 32.31540197903068,
+        "ci_low": 88.94367772955121,
+        "ci_high": 215.61772577922028,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "wald": {
+        "tau": 153.99087652380103,
+        "se": 39.22442601533031,
+        "ci_low": 77.1124142194977,
+        "ci_high": 230.8693388281044
+      },
+      "window": [
+        38,
+        46
+      ],
+      "n_window": 33,
+      "window_carers": [
+        "spring-east-02",
+        "spring-east-03",
+        "spring-east-04",
+        "spring-east-05",
+        "spring-east-06",
+        "spring-east-07",
+        "spring-east-08",
+        "spring-east-09",
+        "spring-east-10",
+        "spring-east-15",
+        "spring-east-16",
+        "spring-east-17",
+        "spring-east-18",
+        "spring-east-19",
+        "spring-east-20",
+        "spring-east-21",
+        "spring-east-23",
+        "spring-east-28",
+        "spring-east-29",
+        "spring-east-30",
+        "spring-east-31",
+        "spring-east-32",
+        "spring-east-34",
+        "spring-east-35",
+        "spring-east-36",
+        "spring-east-41",
+        "spring-east-42",
+        "spring-east-43",
+        "spring-east-45",
+        "spring-east-46",
+        "spring-east-47",
+        "spring-east-48",
+        "spring-east-49"
+      ],
+      "robustness": [
+        {
+          "kind": "窗宽4",
+          "tau": 144.98556210720415,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽5",
+          "tau": 138.27147952503464,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽6",
+          "tau": 134.14099643265115,
+          "sign": 1
+        },
+        {
+          "kind": "照护人分数取最小值",
+          "tau": 58.837440381557826,
+          "sign": 1
+        },
+        {
+          "kind": "拒访与未到随访期只计服务休息",
+          "tau": 146.48059542796335,
+          "sign": 1
+        }
+      ],
+      "missing": {
+        "refused": [],
+        "pending": [
+          "spring-east-17"
+        ],
+        "missed_visits": 9,
+        "offered_with_missed": [
+          "spring-east-06",
+          "spring-east-07",
+          "spring-east-19",
+          "spring-east-23",
+          "spring-east-34",
+          "spring-east-35",
+          "spring-east-46",
+          "spring-east-47"
+        ]
+      },
+      "concurrent": [],
+      "admissible": true,
+      "reasons": []
+    },
+    {
+      "scope": "spring-west",
+      "season": "spring",
+      "district": "west",
+      "cutoff": 47,
+      "candidates": {
+        "lower": 45,
+        "upper": 49
+      },
+      "min_side_size": 12,
+      "n_carers": 47,
+      "bandwidth": 4,
+      "first_stage": {
+        "tau": 0.9415204678362552,
+        "se": 0.11881245105514712,
+        "ci_low": 0.7086523428532389,
+        "ci_high": 1.1743885928192714,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "reduced_form": {
+        "tau": 144.98556210720415,
+        "se": 31.974867226338453,
+        "ci_low": 82.31597393313064,
+        "ci_high": 207.65515028127766,
+        "n_left": 14,
+        "n_right": 18
+      },
+      "service_form": {
+        "tau": 152.28070175438575,
+        "se": 32.31540197903068,
+        "ci_low": 88.94367772955121,
+        "ci_high": 215.61772577922028,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "wald": {
+        "tau": 153.99087652380103,
+        "se": 39.22442601533031,
+        "ci_low": 77.1124142194977,
+        "ci_high": 230.8693388281044
+      },
+      "window": [
+        43,
+        51
+      ],
+      "n_window": 33,
+      "window_carers": [
+        "spring-west-02",
+        "spring-west-03",
+        "spring-west-04",
+        "spring-west-05",
+        "spring-west-06",
+        "spring-west-07",
+        "spring-west-08",
+        "spring-west-09",
+        "spring-west-10",
+        "spring-west-15",
+        "spring-west-16",
+        "spring-west-17",
+        "spring-west-18",
+        "spring-west-19",
+        "spring-west-20",
+        "spring-west-21",
+        "spring-west-23",
+        "spring-west-28",
+        "spring-west-29",
+        "spring-west-30",
+        "spring-west-31",
+        "spring-west-32",
+        "spring-west-34",
+        "spring-west-35",
+        "spring-west-36",
+        "spring-west-41",
+        "spring-west-42",
+        "spring-west-43",
+        "spring-west-45",
+        "spring-west-46",
+        "spring-west-47",
+        "spring-west-48",
+        "spring-west-49"
+      ],
+      "robustness": [
+        {
+          "kind": "窗宽4",
+          "tau": 144.98556210720415,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽5",
+          "tau": 138.27147952503464,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽6",
+          "tau": 134.14099643265115,
+          "sign": 1
+        },
+        {
+          "kind": "照护人分数取最小值",
+          "tau": 58.837440381557826,
+          "sign": 1
+        },
+        {
+          "kind": "拒访与未到随访期只计服务休息",
+          "tau": 146.48059542796335,
+          "sign": 1
+        }
+      ],
+      "missing": {
+        "refused": [],
+        "pending": [
+          "spring-west-17"
+        ],
+        "missed_visits": 9,
+        "offered_with_missed": [
+          "spring-west-06",
+          "spring-west-07",
+          "spring-west-19",
+          "spring-west-23",
+          "spring-west-34",
+          "spring-west-35",
+          "spring-west-46",
+          "spring-west-47"
+        ]
+      },
+      "concurrent": [],
+      "admissible": true,
+      "reasons": []
+    },
+    {
+      "scope": "fall-east",
+      "season": "fall",
+      "district": "east",
+      "cutoff": 43,
+      "candidates": {
+        "lower": 41,
+        "upper": 45
+      },
+      "min_side_size": 12,
+      "n_carers": 47,
+      "bandwidth": 4,
+      "first_stage": {
+        "tau": 0.9415204678362552,
+        "se": 0.11881245105514712,
+        "ci_low": 0.7086523428532389,
+        "ci_high": 1.1743885928192714,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "reduced_form": {
+        "tau": 144.98556210720415,
+        "se": 31.974867226338453,
+        "ci_low": 82.31597393313064,
+        "ci_high": 207.65515028127766,
+        "n_left": 14,
+        "n_right": 18
+      },
+      "service_form": {
+        "tau": 152.28070175438575,
+        "se": 32.31540197903068,
+        "ci_low": 88.94367772955121,
+        "ci_high": 215.61772577922028,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "wald": {
+        "tau": 153.99087652380103,
+        "se": 39.22442601533031,
+        "ci_low": 77.1124142194977,
+        "ci_high": 230.8693388281044
+      },
+      "window": [
+        39,
+        47
+      ],
+      "n_window": 33,
+      "window_carers": [
+        "fall-east-02",
+        "fall-east-03",
+        "fall-east-04",
+        "fall-east-05",
+        "fall-east-06",
+        "fall-east-07",
+        "fall-east-08",
+        "fall-east-09",
+        "fall-east-10",
+        "fall-east-15",
+        "fall-east-16",
+        "fall-east-17",
+        "fall-east-18",
+        "fall-east-19",
+        "fall-east-20",
+        "fall-east-21",
+        "fall-east-23",
+        "fall-east-28",
+        "fall-east-29",
+        "fall-east-30",
+        "fall-east-31",
+        "fall-east-32",
+        "fall-east-34",
+        "fall-east-35",
+        "fall-east-36",
+        "fall-east-41",
+        "fall-east-42",
+        "fall-east-43",
+        "fall-east-45",
+        "fall-east-46",
+        "fall-east-47",
+        "fall-east-48",
+        "fall-east-49"
+      ],
+      "robustness": [
+        {
+          "kind": "窗宽4",
+          "tau": 144.98556210720415,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽5",
+          "tau": 138.27147952503464,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽6",
+          "tau": 134.14099643265115,
+          "sign": 1
+        },
+        {
+          "kind": "照护人分数取最小值",
+          "tau": 58.837440381557826,
+          "sign": 1
+        },
+        {
+          "kind": "拒访与未到随访期只计服务休息",
+          "tau": 146.48059542796335,
+          "sign": 1
+        }
+      ],
+      "missing": {
+        "refused": [],
+        "pending": [
+          "fall-east-17"
+        ],
+        "missed_visits": 9,
+        "offered_with_missed": [
+          "fall-east-06",
+          "fall-east-07",
+          "fall-east-19",
+          "fall-east-23",
+          "fall-east-34",
+          "fall-east-35",
+          "fall-east-46",
+          "fall-east-47"
+        ]
+      },
+      "concurrent": [],
+      "admissible": true,
+      "reasons": []
+    },
+    {
+      "scope": "fall-west",
+      "season": "fall",
+      "district": "west",
+      "cutoff": 48,
+      "candidates": {
+        "lower": 46,
+        "upper": 50
+      },
+      "min_side_size": 12,
+      "n_carers": 47,
+      "bandwidth": 4,
+      "first_stage": {
+        "tau": 0.9415204678362552,
+        "se": 0.11881245105514712,
+        "ci_low": 0.7086523428532389,
+        "ci_high": 1.1743885928192714,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "reduced_form": {
+        "tau": 144.98556210720415,
+        "se": 31.974867226338453,
+        "ci_low": 82.31597393313064,
+        "ci_high": 207.65515028127766,
+        "n_left": 14,
+        "n_right": 18
+      },
+      "service_form": {
+        "tau": 152.28070175438575,
+        "se": 32.31540197903068,
+        "ci_low": 88.94367772955121,
+        "ci_high": 215.61772577922028,
+        "n_left": 15,
+        "n_right": 18
+      },
+      "wald": {
+        "tau": 153.99087652380103,
+        "se": 39.22442601533031,
+        "ci_low": 77.1124142194977,
+        "ci_high": 230.8693388281044
+      },
+      "window": [
+        44,
+        52
+      ],
+      "n_window": 33,
+      "window_carers": [
+        "fall-west-02",
+        "fall-west-03",
+        "fall-west-04",
+        "fall-west-05",
+        "fall-west-06",
+        "fall-west-07",
+        "fall-west-08",
+        "fall-west-09",
+        "fall-west-10",
+        "fall-west-15",
+        "fall-west-16",
+        "fall-west-17",
+        "fall-west-18",
+        "fall-west-19",
+        "fall-west-20",
+        "fall-west-21",
+        "fall-west-23",
+        "fall-west-28",
+        "fall-west-29",
+        "fall-west-30",
+        "fall-west-31",
+        "fall-west-32",
+        "fall-west-34",
+        "fall-west-35",
+        "fall-west-36",
+        "fall-west-41",
+        "fall-west-42",
+        "fall-west-43",
+        "fall-west-45",
+        "fall-west-46",
+        "fall-west-47",
+        "fall-west-48",
+        "fall-west-49"
+      ],
+      "robustness": [
+        {
+          "kind": "窗宽4",
+          "tau": 144.98556210720415,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽5",
+          "tau": 138.27147952503464,
+          "sign": 1
+        },
+        {
+          "kind": "窗宽6",
+          "tau": 134.14099643265115,
+          "sign": 1
+        },
+        {
+          "kind": "照护人分数取最小值",
+          "tau": 58.837440381557826,
+          "sign": 1
+        },
+        {
+          "kind": "拒访与未到随访期只计服务休息",
+          "tau": 146.48059542796335,
+          "sign": 1
+        }
+      ],
+      "missing": {
+        "refused": [],
+        "pending": [
+          "fall-west-17"
+        ],
+        "missed_visits": 9,
+        "offered_with_missed": [
+          "fall-west-06",
+          "fall-west-07",
+          "fall-west-19",
+          "fall-west-23",
+          "fall-west-34",
+          "fall-west-35",
+          "fall-west-46",
+          "fall-west-47"
+        ]
+      },
+      "concurrent": [
+        {
+          "policy": "weekend_transport",
+          "from_score": 48,
+          "distance": 0
+        }
+      ],
+      "admissible": false,
+      "reasons": [
+        "同一门槛附近有同期政策跳变（weekend_transport@48），跳变不能全归给喘息服务"
+      ]
+    }
+  ],
+  "pooled": {
+    "first_stage": {
+      "tau": 0.9415204678362552,
+      "se": 0.06859640059976842,
+      "ci_low": 0.8070739931916273,
+      "ci_high": 1.075966942480883,
+      "n_pooled": 3
+    },
+    "rest_total": {
+      "tau": 144.98556210720415,
+      "se": 18.460698200429047,
+      "ci_low": 108.80325850489983,
+      "ci_high": 181.16786570950848,
+      "n_pooled": 3
+    },
+    "rest_service": {
+      "tau": 152.28070175438575,
+      "se": 18.657306031564328,
+      "ci_low": 115.71305388397775,
+      "ci_high": 188.84834962479374,
+      "n_pooled": 3
+    }
+  },
+  "integrity": {
+    "review_flip_count": 8,
+    "n_reviews": 32,
+    "n_carers": 188,
+    "n_applications": 208,
+    "interview_states": {
+      "observed": 168,
+      "refused": 12,
+      "pending": 8
+    },
+    "visits_missed_total": 48
+  },
+  "policies": [
+    {
+      "scope": "fall-east",
+      "policy": "keep",
+      "threshold": 43,
+      "n_eligible": 18,
+      "newly_added": [],
+      "newly_removed": [],
+      "assigned": [
+        {
+          "carer": "fall-east-12",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-11"
+          ],
+          "slot": "e-weekday",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-12",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-12"
+          ],
+          "slot": "e-weekend",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-38",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-38"
+          ],
+          "slot": "e-weekday",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-50",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-50"
+          ],
+          "slot": "e-weekday",
+          "score": 48
+        },
+        {
+          "carer": "fall-east-23",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-23"
+          ],
+          "slot": "e-weekday",
+          "score": 47
+        },
+        {
+          "carer": "fall-east-35",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-35"
+          ],
+          "slot": "e-weekday",
+          "score": 46
+        },
+        {
+          "carer": "fall-east-08",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-08"
+          ],
+          "slot": "e-weekday",
+          "score": 45
+        },
+        {
+          "carer": "fall-east-47",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-47"
+          ],
+          "slot": "e-weekday",
+          "score": 45
+        },
+        {
+          "carer": "fall-east-20",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-20"
+          ],
+          "slot": "e-weekday",
+          "score": 44
+        },
+        {
+          "carer": "fall-east-32",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-32"
+          ],
+          "slot": "e-weekday",
+          "score": 43
+        },
+        {
+          "carer": "fall-east-45",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-44"
+          ],
+          "slot": "e-weekday",
+          "score": 43
+        }
+      ],
+      "todos": [
+        {
+          "carer": "fall-east-51",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-51"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-24",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-24"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-36",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-36"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-09",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-09"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-48",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-48"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-21",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-21"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-34",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-33"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-06",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-06"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-45",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-45"
+          ],
+          "reason": "容量不足"
+        }
+      ],
+      "covered_carers": [
+        "fall-east-08",
+        "fall-east-12",
+        "fall-east-20",
+        "fall-east-23",
+        "fall-east-32",
+        "fall-east-35",
+        "fall-east-38",
+        "fall-east-47",
+        "fall-east-50"
+      ],
+      "slots": {
+        "e-weekday": {
+          "total": 24,
+          "already_promised": 9,
+          "remaining_after": 5
+        },
+        "e-weekend": {
+          "total": 8,
+          "already_promised": 7,
+          "remaining_after": 0
+        }
+      },
+      "newly_covered": [],
+      "expected": {
+        "carers": 0,
+        "minutes": 0,
+        "note": "维持门槛，人群不变"
+      },
+      "evidence": {
+        "usable": true,
+        "note": "维持门槛，无新增人群"
+      }
+    },
+    {
+      "scope": "fall-east",
+      "policy": "lower",
+      "threshold": 41,
+      "n_eligible": 22,
+      "newly_added": [
+        "fall-east-05",
+        "fall-east-17",
+        "fall-east-18",
+        "fall-east-30"
+      ],
+      "newly_removed": [],
+      "assigned": [
+        {
+          "carer": "fall-east-12",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-11"
+          ],
+          "slot": "e-weekday",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-12",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-12"
+          ],
+          "slot": "e-weekend",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-38",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-38"
+          ],
+          "slot": "e-weekday",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-50",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-50"
+          ],
+          "slot": "e-weekday",
+          "score": 48
+        },
+        {
+          "carer": "fall-east-23",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-23"
+          ],
+          "slot": "e-weekday",
+          "score": 47
+        },
+        {
+          "carer": "fall-east-35",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-35"
+          ],
+          "slot": "e-weekday",
+          "score": 46
+        },
+        {
+          "carer": "fall-east-08",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-08"
+          ],
+          "slot": "e-weekday",
+          "score": 45
+        },
+        {
+          "carer": "fall-east-47",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-47"
+          ],
+          "slot": "e-weekday",
+          "score": 45
+        },
+        {
+          "carer": "fall-east-20",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-20"
+          ],
+          "slot": "e-weekday",
+          "score": 44
+        },
+        {
+          "carer": "fall-east-32",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-32"
+          ],
+          "slot": "e-weekday",
+          "score": 43
+        },
+        {
+          "carer": "fall-east-45",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-44"
+          ],
+          "slot": "e-weekday",
+          "score": 43
+        },
+        {
+          "carer": "fall-east-05",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-05"
+          ],
+          "slot": "e-weekday",
+          "score": 42
+        },
+        {
+          "carer": "fall-east-17",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-17"
+          ],
+          "slot": "e-weekday",
+          "score": 41
+        }
+      ],
+      "todos": [
+        {
+          "carer": "fall-east-51",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-51"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-24",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-24"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-36",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-36"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-09",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-09"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-48",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-48"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-21",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-21"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-34",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-33"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-06",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-06"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-45",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-45"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-18",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-18"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-30",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-30"
+          ],
+          "reason": "容量不足"
+        }
+      ],
+      "covered_carers": [
+        "fall-east-05",
+        "fall-east-08",
+        "fall-east-12",
+        "fall-east-17",
+        "fall-east-20",
+        "fall-east-23",
+        "fall-east-32",
+        "fall-east-35",
+        "fall-east-38",
+        "fall-east-47",
+        "fall-east-50"
+      ],
+      "slots": {
+        "e-weekday": {
+          "total": 24,
+          "already_promised": 9,
+          "remaining_after": 3
+        },
+        "e-weekend": {
+          "total": 8,
+          "already_promised": 7,
+          "remaining_after": 0
+        }
+      },
+      "newly_covered": [
+        "fall-east-05",
+        "fall-east-17"
+      ],
+      "expected": {
+        "carers": 2,
+        "minutes": 290.0,
+        "note": "按该范围断点估计的门槛效应外推到受影响人群"
+      },
+      "evidence": {
+        "usable": true,
+        "note": "受影响分数段 [41, 42] 在可估计范围 [39, 47] 内"
+      }
+    },
+    {
+      "scope": "fall-east",
+      "policy": "upper",
+      "threshold": 45,
+      "n_eligible": 14,
+      "newly_added": [],
+      "newly_removed": [
+        "fall-east-06",
+        "fall-east-20",
+        "fall-east-32",
+        "fall-east-45"
+      ],
+      "assigned": [
+        {
+          "carer": "fall-east-12",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-11"
+          ],
+          "slot": "e-weekday",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-12",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-12"
+          ],
+          "slot": "e-weekend",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-38",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-38"
+          ],
+          "slot": "e-weekday",
+          "score": 49
+        },
+        {
+          "carer": "fall-east-50",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-50"
+          ],
+          "slot": "e-weekday",
+          "score": 48
+        },
+        {
+          "carer": "fall-east-23",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-23"
+          ],
+          "slot": "e-weekday",
+          "score": 47
+        },
+        {
+          "carer": "fall-east-35",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-35"
+          ],
+          "slot": "e-weekday",
+          "score": 46
+        },
+        {
+          "carer": "fall-east-08",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-08"
+          ],
+          "slot": "e-weekday",
+          "score": 45
+        },
+        {
+          "carer": "fall-east-47",
+          "district": "east",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-47"
+          ],
+          "slot": "e-weekday",
+          "score": 45
+        }
+      ],
+      "todos": [
+        {
+          "carer": "fall-east-51",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-51"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-24",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-24"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-36",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-36"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-09",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-09"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-48",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-east-48"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-21",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-21"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-east-34",
+          "district": "east",
+          "time_kind": "weekend",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-east-33"
+          ],
+          "reason": "容量不足"
+        }
+      ],
+      "covered_carers": [
+        "fall-east-08",
+        "fall-east-12",
+        "fall-east-23",
+        "fall-east-35",
+        "fall-east-38",
+        "fall-east-47",
+        "fall-east-50"
+      ],
+      "slots": {
+        "e-weekday": {
+          "total": 24,
+          "already_promised": 9,
+          "remaining_after": 8
+        },
+        "e-weekend": {
+          "total": 8,
+          "already_promised": 7,
+          "remaining_after": 0
+        }
+      },
+      "newly_covered": [],
+      "expected": {
+        "carers": -2,
+        "minutes": -290.0,
+        "note": "按该范围断点估计的门槛效应外推到受影响人群"
+      },
+      "evidence": {
+        "usable": true,
+        "note": "受影响分数段 [43, 44] 在可估计范围 [39, 47] 内"
+      }
+    },
+    {
+      "scope": "fall-west",
+      "policy": "keep",
+      "threshold": 48,
+      "n_eligible": 18,
+      "newly_added": [],
+      "newly_removed": [],
+      "assigned": [
+        {
+          "carer": "fall-west-12",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-11"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-25",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-25"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-38",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-38"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-37",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-37"
+          ],
+          "slot": "w-weekday",
+          "score": 53
+        },
+        {
+          "carer": "fall-west-50",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-50"
+          ],
+          "slot": "w-weekday",
+          "score": 53
+        },
+        {
+          "carer": "fall-west-10",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-10"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-23",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-22",
+            "recipient-fall-west-23"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-49",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-49"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-35",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-35"
+          ],
+          "slot": "w-weekday",
+          "score": 51
+        }
+      ],
+      "todos": [
+        {
+          "carer": "fall-west-08",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-08"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-34",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-34"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-47",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-47"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-07",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-07"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-20",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-20"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-46",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-46"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-19",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-19"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-32",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-32"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-45",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-44"
+          ],
+          "reason": "容量不足"
+        }
+      ],
+      "covered_carers": [
+        "fall-west-10",
+        "fall-west-12",
+        "fall-west-23",
+        "fall-west-25",
+        "fall-west-35",
+        "fall-west-37",
+        "fall-west-38",
+        "fall-west-49",
+        "fall-west-50"
+      ],
+      "slots": {
+        "w-weekday": {
+          "total": 13,
+          "already_promised": 4,
+          "remaining_after": 0
+        },
+        "w-weekend": {
+          "total": 5,
+          "already_promised": 5,
+          "remaining_after": 0
+        }
+      },
+      "newly_covered": [],
+      "expected": {
+        "carers": 0,
+        "minutes": 0,
+        "note": "维持门槛，人群不变"
+      },
+      "evidence": {
+        "usable": false,
+        "note": "该范围门槛效应不可归因或证据不足，只能先收集随访"
+      }
+    },
+    {
+      "scope": "fall-west",
+      "policy": "lower",
+      "threshold": 46,
+      "n_eligible": 23,
+      "newly_added": [
+        "fall-west-04",
+        "fall-west-05",
+        "fall-west-17",
+        "fall-west-31",
+        "fall-west-43"
+      ],
+      "newly_removed": [],
+      "assigned": [
+        {
+          "carer": "fall-west-12",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-11"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-25",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-25"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-38",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-38"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-37",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-37"
+          ],
+          "slot": "w-weekday",
+          "score": 53
+        },
+        {
+          "carer": "fall-west-50",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-50"
+          ],
+          "slot": "w-weekday",
+          "score": 53
+        },
+        {
+          "carer": "fall-west-10",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-10"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-23",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-22",
+            "recipient-fall-west-23"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-49",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-49"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-35",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-35"
+          ],
+          "slot": "w-weekday",
+          "score": 51
+        }
+      ],
+      "todos": [
+        {
+          "carer": "fall-west-08",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-08"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-34",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-34"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-47",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-47"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-07",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-07"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-20",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-20"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-46",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-46"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-19",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-19"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-32",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-32"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-45",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-44"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-05",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-05"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-31",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-31"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-04",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-04"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-17",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-17"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-43",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-43"
+          ],
+          "reason": "容量不足"
+        }
+      ],
+      "covered_carers": [
+        "fall-west-10",
+        "fall-west-12",
+        "fall-west-23",
+        "fall-west-25",
+        "fall-west-35",
+        "fall-west-37",
+        "fall-west-38",
+        "fall-west-49",
+        "fall-west-50"
+      ],
+      "slots": {
+        "w-weekday": {
+          "total": 13,
+          "already_promised": 4,
+          "remaining_after": 0
+        },
+        "w-weekend": {
+          "total": 5,
+          "already_promised": 5,
+          "remaining_after": 0
+        }
+      },
+      "newly_covered": [],
+      "expected": null,
+      "evidence": {
+        "usable": false,
+        "note": "该范围门槛效应不可归因或证据不足，只能先收集随访"
+      }
+    },
+    {
+      "scope": "fall-west",
+      "policy": "upper",
+      "threshold": 50,
+      "n_eligible": 12,
+      "newly_added": [],
+      "newly_removed": [
+        "fall-west-07",
+        "fall-west-19",
+        "fall-west-20",
+        "fall-west-32",
+        "fall-west-45",
+        "fall-west-46"
+      ],
+      "assigned": [
+        {
+          "carer": "fall-west-12",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-11"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-25",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-25"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-38",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-38"
+          ],
+          "slot": "w-weekday",
+          "score": 54
+        },
+        {
+          "carer": "fall-west-37",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-37"
+          ],
+          "slot": "w-weekday",
+          "score": 53
+        },
+        {
+          "carer": "fall-west-50",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-50"
+          ],
+          "slot": "w-weekday",
+          "score": 53
+        },
+        {
+          "carer": "fall-west-10",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-10"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-23",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-22",
+            "recipient-fall-west-23"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-49",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-49"
+          ],
+          "slot": "w-weekday",
+          "score": 52
+        },
+        {
+          "carer": "fall-west-35",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-35"
+          ],
+          "slot": "w-weekday",
+          "score": 51
+        }
+      ],
+      "todos": [
+        {
+          "carer": "fall-west-08",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-08"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-34",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 540,
+          "stop": 660,
+          "minutes": 120,
+          "beneficiaries": [
+            "recipient-fall-west-34"
+          ],
+          "reason": "容量不足"
+        },
+        {
+          "carer": "fall-west-47",
+          "district": "west",
+          "time_kind": "weekday",
+          "start": 555,
+          "stop": 660,
+          "minutes": 105,
+          "beneficiaries": [
+            "recipient-fall-west-47"
+          ],
+          "reason": "容量不足"
+        }
+      ],
+      "covered_carers": [
+        "fall-west-10",
+        "fall-west-12",
+        "fall-west-23",
+        "fall-west-25",
+        "fall-west-35",
+        "fall-west-37",
+        "fall-west-38",
+        "fall-west-49",
+        "fall-west-50"
+      ],
+      "slots": {
+        "w-weekday": {
+          "total": 13,
+          "already_promised": 4,
+          "remaining_after": 0
+        },
+        "w-weekend": {
+          "total": 5,
+          "already_promised": 5,
+          "remaining_after": 0
+        }
+      },
+      "newly_covered": [],
+      "expected": null,
+      "evidence": {
+        "usable": false,
+        "note": "该范围门槛效应不可归因或证据不足，只能先收集随访"
+      }
+    }
+  ],
+  "locked_commitments": [
+    {
+      "commitment": "c1",
+      "carer": "fall-east-01",
+      "beneficiary": "recipient-fall-east-01",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 650,
+      "matches_duty": false
+    },
+    {
+      "commitment": "c2",
+      "carer": "fall-west-01",
+      "beneficiary": "recipient-fall-west-01",
+      "slot": "w-weekday",
+      "time_kind": "weekday",
+      "start": 560,
+      "stop": 650,
+      "matches_duty": true
+    },
+    {
+      "commitment": "c3",
+      "carer": "fall-west-01",
+      "beneficiary": "recipient-fall-west-01",
+      "slot": "w-weekday",
+      "time_kind": "weekday",
+      "start": 690,
+      "stop": 750,
+      "matches_duty": false
+    }
+  ],
+  "locked_unmet": {
+    "fall-east-01": [
+      {
+        "carer": "fall-east-01",
+        "district": "east",
+        "time_kind": "weekend",
+        "start": 540,
+        "stop": 660,
+        "minutes": 120,
+        "beneficiaries": [
+          "recipient-fall-east-00"
+        ]
+      },
+      {
+        "carer": "fall-east-01",
+        "district": "east",
+        "time_kind": "weekday",
+        "start": 565,
+        "stop": 665,
+        "minutes": 100,
+        "beneficiaries": [
+          "other-fall-east-01"
+        ]
+      }
+    ],
+    "fall-west-01": [
+      {
+        "carer": "fall-west-01",
+        "district": "west",
+        "time_kind": "weekday",
+        "start": 580,
+        "stop": 680,
+        "minutes": 100,
+        "beneficiaries": [
+          "other-fall-west-01"
+        ]
+      }
+    ]
+  },
+  "unmatched_commitments": [
+    {
+      "commitment": "c1",
+      "carer": "fall-east-01",
+      "beneficiary": "recipient-fall-east-01",
+      "slot": "e-weekday",
+      "time_kind": "weekday",
+      "start": 540,
+      "stop": 650,
+      "matches_duty": false
+    },
+    {
+      "commitment": "c3",
+      "carer": "fall-west-01",
+      "beneficiary": "recipient-fall-west-01",
+      "slot": "w-weekday",
+      "time_kind": "weekday",
+      "start": 690,
+      "stop": 750,
+      "matches_duty": false
+    }
+  ]
+}

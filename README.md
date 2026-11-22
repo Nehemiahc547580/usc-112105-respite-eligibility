@@ -10,3 +10,20 @@
 python3 inspect_inputs.py
 python3 -m unittest discover -s tests -v
 ```
+
+## 政策分析工具
+
+`respite` 包把锁定评估、分区季门槛、例外裁决、预约兑现与六周随访
+组织成可重复更新的断点分析与下季名额试算，方法约定见
+[分析方法](docs/analysis.md)。
+
+```sh
+# 生成报告与机器可核对结果（outputs/report.md、outputs/results.json）
+python3 -m respite report --data data --out outputs
+
+# 核准一个候选政策并回写可兑现时段与继续核查人群
+python3 -m respite approve --data data --out outputs --scope fall-east --policy lower
+# --policy 可选 keep / lower / upper / reserve（保留一个季度补齐证据）
+```
+
+每份输出都带数据版本号；改动任何输入都会改变版本号，审核以此追溯。
